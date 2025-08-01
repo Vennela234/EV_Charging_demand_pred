@@ -254,5 +254,3 @@ if multi_counties:
     st.success(f"Forecasted EV adoption growth over next 3 years — {growth_sentence}")
 
 st.success("Forecast complete")
-
-st.markdown("Prepared for the **AICTE Internship Cycle 2 by S4F**")
